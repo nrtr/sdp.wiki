@@ -1,4 +1,4 @@
-# Oracle Database Labs en Markdown
+# Oracle Database Labs 
 
 Coleccion de archivos Markdown listos para GitHub, con laboratorios guiados y un anexo de comandos, **ajustados a tu contexto de Oracle RAC en OCI**.
 
